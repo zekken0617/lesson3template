@@ -1,0 +1,24 @@
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Lesson1.csproj.AssemblyReference.cache
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Lesson1.csproj.GenerateResource.cache
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Lesson1.csproj.CoreCompileInputs.cache
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\bin\Debug\Activity1.exe.config
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\bin\Debug\Activity1.exe
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\bin\Debug\Activity1.pdb
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Lesson1.Activity1.resources
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Activity1.Properties.Resources.resources
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Activity1.exe
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Activity1.pdb
+C:\Users\C203-07\Documents\Co_John cpe302\datastructures\Lesson1\Lesson1\obj\Debug\Activity1.exe.config
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\bin\Debug\Activity1.exe.config
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\bin\Debug\Activity1.exe
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\bin\Debug\Activity1.pdb
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Lesson1.csproj.AssemblyReference.cache
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Activity1.exe.config
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Lesson1.Activity1.resources
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Activity1.Properties.Resources.resources
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Lesson1.csproj.GenerateResource.cache
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Lesson1.csproj.CoreCompileInputs.cache
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Activity1.exe
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Activity1.pdb
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Activity1.Lesson2Act.resources
+D:\School\DSAL\Lesson 2 Examples\Example 2\Lesson-1\Lesson1\Lesson1\obj\Debug\Lesson1.Activity2.resources
